@@ -4,7 +4,7 @@ import { Elements, CardElement, useStripe, useElements } from '@stripe/react-str
 import { Container, Segment, Header, Button, Message} from 'semantic-ui-react';
 import { useNavigate } from 'react-router-dom';
 
-const stripePromise = loadStripe('pk_test_51SJi2B4Qj0wT9jGizk3ABy1JKRncRAZVXJVpzFNIdW9rDREPsJdGryMERN88z5n6AsbjcQcpHy8sal5lm3HmBleU00WuWoj7Sd');
+const stripePromise = loadStripe('pk_test_51SO9IJGLAlxfLPJOhkhlXvVjrWBGV835J8SGnSJT0uVfM8ViWWOK3QiDEYpgrEGv5Qiq2yySdcUtnneAoHQXoDiR00BVGNFan8');
 
 const CheckoutForm = () => {
   const stripe = useStripe();
